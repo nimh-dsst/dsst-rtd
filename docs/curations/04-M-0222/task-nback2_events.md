@@ -1,0 +1,21 @@
+# `task-nback2_events.json`
+
+```json
+{
+  "onset": {
+    "Description": "Onset of the trial in seconds, relative to the scanner trigger (first volume).",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the trial in seconds.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Trial type.",
+    "Levels": {
+      "OneBack": "1-back",
+      "ThreeBack": "3-back"
+    }
+  }
+}
+```

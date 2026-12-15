@@ -103,6 +103,43 @@ Please see [https://clinicaltrials.gov/study/NCT00088699](https://clinicaltrials
   - Female subjects who are either pregnant or nursing.
   - Current NIMH employee/staff or their immediate family member.
 
+## Notes on the `task-emoeval` events files
+
+Participants completed two blocks of each task condition in which they were shown emotional faces and asked to either identify the emotional valence (happy/neutral or sad/angry, the explicit condition) or sex (male or female, the implicit condition).
+
+These are the usual lengths and timings of trials:
+
+- 33 to 34 trials per block
+- 3.26 to 3.4 s between trials and about 28.3 s between blocks
+- First trial at 25.0 to 25.4 s and last trial at 258 to 278 s
+
+## Notes on the `task-dotprobe` events files
+
+Each run has an Angry block and then a Happy block of 72 face-pair trials each, so a complete run has 144 trials (142 in the Session 4 version of the task). Each trial runs as follows:
+
+- A 0.5 s fixation cross
+- Two faces side by side for 0.5 s (the `onset`)
+- A probe for 0.2 s, placed where one of the faces was
+- A 1.3 s blank interstimulus interval
+
+The participant presses 1 for a probe on the left and 3 for a probe on the right. `trial_type` gives the block, the congruency and the probe side:
+
+- Congruent: The probe appears where the emotional face was.
+- Incongruent: The probe appears where the neutral face was.
+- Neutral: Both faces were neutral.
+
+## Notes on the `task-nback1` events files
+
+These events files were converted from the original Neurobehavioral Systems **Presentation** software output log files. There is one row in each events file per digit shown.
+
+- No scanner pulses are logged in the Presentation files, so `onset` is relative to the start of the Presentation scenario.
+- The `duration` column is how long the digit was on screen, not the full 2 second trial.
+- There were exactly 34 "stuck-key" runs, which were re-scored during this curation to ignore the stuck "5" key.
+
+## Notes on the `task-nback2` events files
+
+These events files were labeled as `task-nback` in past dataset versions. The difference between these `task-nback2` and the above `task-nback1` events files is that the `task-nback2` events files were not generated from the original **Presentation** task. The `task-nback2` events files come from the regressor files of a different implementation, with variations in both the timing and the structure of the task. For instance, the `trial_type` is only either `OneBack` or `ThreeBack` in this `task-nback2` version.
+
 ## Questions or feedback
 
 For dataset curation questions, feedback, or requests please email the NIMH Data Science & Sharing Team at [nimhdsst@mail.nih.gov](mailto:nimhdsst@mail.nih.gov) or comment here. For questions about the study design or any other available data, please email Jen Evans at [jennifer.evans@nih.gov](mailto:jennifer.evans@nih.gov).

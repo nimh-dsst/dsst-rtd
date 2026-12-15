@@ -3,7 +3,7 @@
 ```json
 {
     "Name": "NIMH Ketamine Mechanism of Action Study",
-    "BIDSVersion": "1.11.0",
+    "BIDSVersion": "1.11.2",
     "DatasetType": "raw",
     "License": "CC0",
     "Authors": [
