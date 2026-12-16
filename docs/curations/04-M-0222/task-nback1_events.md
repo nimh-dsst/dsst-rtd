@@ -23,7 +23,7 @@
     "Units": "s"
   },
   "accuracy": {
-    "Description": "Presentation's own online score (Stim Type), recoded; never recomputed.",
+    "Description": "Presentation's own online score (Stim Type), recoded.",
     "Levels": {
       "correct": "Presentation 'hit'",
       "incorrect": "Presentation 'incorrect'",

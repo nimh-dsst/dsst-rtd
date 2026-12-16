@@ -24,6 +24,9 @@
     ],
     "ReferencesAndLinks": [
         "https://clinicaltrials.gov/study/NCT00088699"
+    ],
+    "AdditionalValidation": [
+        "Phenotype"
     ]
 }
 ```
